@@ -30,7 +30,7 @@ The recording api illustrated in the diagram below is not implemented. Its funct
 
 <img src="uml/basic.svg" alt="basic wikispeech uml"  height="500" width="500"> 
 
-<img src="uml/basic.svg" alt="basic wikispeech uml"  height="500" width="500"> 
+<img src="uml/basic.png" alt="basic wikispeech uml"  height="500" width="500"> 
 
 
 
