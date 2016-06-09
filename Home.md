@@ -32,6 +32,8 @@ The recording api illustrated in the diagram below is not implemented. Its funct
 
 ![basic wikispeech uml](basic.svg)
 
+![basic wikispeech uml](basic.png)
+
 Voice Configuration
 
 
