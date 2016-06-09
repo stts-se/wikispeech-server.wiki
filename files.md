@@ -1,28 +1,28 @@
+* 
 
+* wikispeech.py
+* voice_config.py
 
-wikispeech.py
-voice_config.py
+* tokeniser.py
+* wikilex.py
 
-tokeniser.py
-wikilex.py
+* adapters
+** 	__init__.py
+** 	espeak_adapter.py
+** 	flite_adapter.py
+**   	hts_engine_adapter.py
+** 	marytts_adapter.py
+** 	maryxml_converter.py
+** 	maryxml2json.py
+** 	xml2json.py
 
-adapters
-	__init__.py
-	espeak_adapter.py
-	flite_adapter.py
-  	hts_engine_adapter.py
-	marytts_adapter.py
-	maryxml_converter.py
-	maryxml2json.py
-	xml2json.py
+* engines
+**	flite
+**	hts_engine
 
-engines
-	flite
-	hts_engine
-
-voices
-	hts
-		cmu_us_arctic_slt_demo.htsvoice
+* voices
+**	hts
+***		cmu_us_arctic_slt_demo.htsvoice
 
 
 
