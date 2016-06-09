@@ -1,12 +1,8 @@
 
-[[pages/files.md]]
-[[api.md]]
-
-<a href="files.md">Files</a>
-
-<a href="api.md">Api</a>
 
 [[files]]
+
+[[api]]
 
 
 Introduction
@@ -48,6 +44,6 @@ Textprocessing
 
 Synthesis
 
-<a href="notes.md">Notes</a>
+[[notes]]
 
 
