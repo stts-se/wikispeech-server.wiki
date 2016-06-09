@@ -1,5 +1,5 @@
 
-[[./files.md]]
+[[pages/files.md]]
 [[api.md]]
 
 <a href="files.md">Files</a>
@@ -41,7 +41,7 @@ Textprocessing
 
 [[uml/textprocessing2.png]]
 
-[[uml/textprocessing2_001.svg]]
+[[uml/textprocessing2_001.png]]
 
 Synthesis
 
