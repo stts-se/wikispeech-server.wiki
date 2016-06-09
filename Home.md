@@ -36,11 +36,8 @@ Textprocessing and synthesis is defined in a configuration file, currently as py
 
 
 
-Textprocessing
+[[Textprocessing]]
 
-[[uml/textprocessing2.png]]
-
-[[uml/textprocessing2_001.png]]
 
 Synthesis
 
