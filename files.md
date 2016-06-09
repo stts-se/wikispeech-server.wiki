@@ -26,9 +26,9 @@
 
 
 
-docs
-	index.html
-	files.md
+* docs
+*	index.html
+*	files.md
 
 test
 	test_api.py
