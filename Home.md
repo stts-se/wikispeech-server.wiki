@@ -1,5 +1,5 @@
 
-[[files.md]]
+[[./files.md]]
 [[api.md]]
 
 <a href="files.md">Files</a>
@@ -27,16 +27,8 @@ The wikispeech route takes text and language as arguments, and passes the text t
 
 The recording api illustrated in the diagram below is not implemented. Its function is to allow for recordings to be played back in the same way as synthesis, with timing markup. It can easily be added, and at least as a simple example probably should be. TODO
 
+[[uml/basic.png]]
 
-<img src="uml/basic.svg" alt="basic wikispeech uml"  height="500" width="500"> 
-
-<img src="uml/basic.png" alt="basic wikispeech uml"  height="500" width="500"> 
-
-
-
-![basic wikispeech uml](basic.svg)
-
-![basic wikispeech uml](basic.png)
 
 Voice Configuration
 
@@ -47,9 +39,9 @@ Textprocessing and synthesis is defined in a configuration file, currently as py
 
 Textprocessing
 
-<img src="uml/textprocessing2.svg" alt="textprocessing uml"  height="500" width="500"> 
+[[uml/textprocessing2.png]]
 
-<img src="uml/textprocessing2_001.svg" alt="textprocessing uml" height="1000"> 
+[[uml/textprocessing2_001.svg]]
 
 Synthesis
 
