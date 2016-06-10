@@ -16,8 +16,8 @@ wikispeech/textprocessing
 		input (required)
 		lang  (required)
 		textprocessor  (default: default textprocessor for language)
-                input_type  (text|ssml (not yet implemented). Default: text)
-                output_type (json|wav (not yet implemented). Default: json)
+		input_type  (text|ssml (not yet implemented). Default: text)
+		output_type (json|wav (not yet implemented). Default: json)
 
 wikispeech/voice
 	OPTIONS ?
