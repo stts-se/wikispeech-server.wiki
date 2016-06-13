@@ -1,11 +1,30 @@
 
-* wikispeech.py
+* wikispeech.py 
+
+``
+Main server code.
+``
+
+* options.py
+
+``Return values for OPTIONS request``
+
 * voice_config.py
 
+``Configuration of textprocessors and synthesis voices``
+
 * tokeniser.py
+
+``A  very simple tokeniser``
+
 * wikilex.py
 
+``Interface to the lexserver api``
+
 * adapters
+
+ ``Interfaces to various synthesis engines``
+
  * 	\_\_init\_\_.py
  * 	espeak_adapter.py
  * 	flite_adapter.py
@@ -24,10 +43,6 @@
   *		cmu_us_arctic_slt_demo.htsvoice
 
 
-
-* docs
- * index.html
- * files.md
 
 * test
  *	test_api.py
