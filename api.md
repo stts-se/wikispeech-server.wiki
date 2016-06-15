@@ -11,8 +11,8 @@ Use "curl -X OPTIONS https://morf.se/wikispeech/" to get up-to-date information 
 		lang  (required)
 		textprocessor  (default: default textprocessor for language)
 		voice  (default: default voice for language)
-		input_type  (text|ssml (not yet implemented). Default: text)
-		output_type (json|wav (not yet implemented). Default: json)
+		input_type  (text|ssml. Default: text)
+		output_type (json|audio (not yet implemented). Default: json)
 
 
 
@@ -30,7 +30,7 @@ Use "curl -X OPTIONS https://morf.se/wikispeech/textprocessing/" to get up-to-da
 		input (required)
 		lang  (required)
 		textprocessor  (default: default textprocessor for language)
-		input_type  (text|ssml (not yet implemented). Default: text)
+		input_type  (text|ssml. Default: text)
 		output_type (json. Default: json)
 
 wikispeech/synthesis
@@ -46,4 +46,4 @@ Use "curl -X OPTIONS https://morf.se/wikispeech/synthesis/" to get up-to-date in
 		input  (required)
 		lang   (required)
 		voice  (default: default voice for language)
-		output_type (json|wav? (not yet implemented). Default: json)
+		output_type (json|audio (not yet implemented). Default: json)
