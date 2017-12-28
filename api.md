@@ -1,6 +1,6 @@
 wikispeech
 
-Use "curl -X OPTIONS https://morf.se/wikispeech/" to get up-to-date information on the api.
+Use "curl -X OPTIONS https://wikispeech.morf.se/" to get up-to-date information on the api.
 
 	OPTIONS
 	GET
@@ -19,7 +19,7 @@ Use "curl -X OPTIONS https://morf.se/wikispeech/" to get up-to-date information 
 
 wikispeech/textprocessing
 
-Use "curl -X OPTIONS https://morf.se/wikispeech/textprocessing/" to get up-to-date information on the api.
+Use "curl -X OPTIONS https://wikispeech.morf.se/textprocessing/" to get up-to-date information on the api.
 
 
 	OPTIONS ?
@@ -35,7 +35,7 @@ Use "curl -X OPTIONS https://morf.se/wikispeech/textprocessing/" to get up-to-da
 
 wikispeech/synthesis
 
-Use "curl -X OPTIONS https://morf.se/wikispeech/synthesis/" to get up-to-date information on the api.
+Use "curl -X OPTIONS https://wikispeech.morf.se/synthesis/" to get up-to-date information on the api.
 
 
 	OPTIONS ?
