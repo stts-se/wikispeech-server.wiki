@@ -36,7 +36,7 @@ Use "curl -X OPTIONS https://wikispeech.morf.se/textprocessing/" to get up-to-da
 wikispeech/synthesis
 
 Use "curl -X OPTIONS https://wikispeech.morf.se/synthesis/" to get up-to-date information on the api.
-
+NOTE 28/12 2017 TODO: The returned json describing the input format is not correct
 
 	OPTIONS ?
 	GET
