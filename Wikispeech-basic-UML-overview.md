@@ -1,0 +1,1 @@
+![Wikispeech basic UML](https://github.com/stts-se/wikispeech_mockup/wiki/uml/basic.png)
